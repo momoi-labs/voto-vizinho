@@ -162,7 +162,13 @@
 }
 
 .mapa-tabela tr.sel {
-  background: var(--color-accent-50);
+  background: var(--color-selected);
+  color: var(--color-selected-foreground);
+}
+
+.mapa-tabela tr.sel td.pos,
+.mapa-tabela tr.sel td.n.red {
+  color: var(--color-selected-foreground);
 }
 
 .mapa-tabela td.n,
