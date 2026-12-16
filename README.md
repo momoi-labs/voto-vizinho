@@ -61,8 +61,9 @@ pnpm preview
 - Vite builds and serves it during development.
 - TanStack Router handles client routes without code generation.
 - `@momoi-labs/kiso-react` provides components, tokens, CSS, and system theme
-  support. It includes `@momoi-labs/kiso` as a dependency. Its stylesheet loads
-  Inter and JetBrains Mono from Google Fonts.
+  support. It includes `@momoi-labs/kiso` as a dependency. Its stylesheet does
+  not load fonts, so `index.html` loads Inter, DM Sans, and JetBrains Mono from
+  Google Fonts.
 - `lucide-react` satisfies Kiso React's icon peer dependency.
 - Leaflet and React Leaflet render the map.
 - ESLint and Prettier check code and formatting.

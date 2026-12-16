@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@momoi-labs/kiso-react':
-        specifier: 0.14.0
-        version: 0.14.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(lucide-react@1.53.0(@types/react@19.3.0)(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(redux@5.0.1)
+        specifier: 0.41.0
+        version: 0.41.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(lucide-react@1.53.0(@types/react@19.3.0)(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(redux@5.0.1)
       '@tanstack/react-router':
         specifier: 1.170.41
         version: 1.170.41(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -408,15 +408,15 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@momoi-labs/kiso-react@0.14.0':
-    resolution: {integrity: sha512-l9qOkmOEZAvWBdeHtbYi9uFN+4fw/YCCoFY8DLgvOo9lQiBbK5ojSHXE+zLb0SUO/p8R7mw10iT2dKfnmzSVSw==}
+  '@momoi-labs/kiso-react@0.41.0':
+    resolution: {integrity: sha512-lRbFae6Hc/0UlOmgd08rZFohl4E6DXMfEdLEyDo3Di5/6xGB+jQRq4OGhF0om5uFVoqhLxQ1z5s2xy8uenJmvQ==}
     peerDependencies:
       lucide-react: '>=1.0.0'
       react: ^19.0.0
       react-dom: ^19.0.0
 
-  '@momoi-labs/kiso@0.18.0':
-    resolution: {integrity: sha512-9KxsrfEW8GoMvemKqsrTx156LOzJrE9hHfBXS5R6rtmMJd+zPxjuR9Ofa+wExcITWYeDx0lmvYOPeIwMRl1J8w==}
+  '@momoi-labs/kiso@1.20.0':
+    resolution: {integrity: sha512-zNEofgjY23GmJy8Es3nrVVeHWiZcPHq5gNUJif6V1/ngpPCZ4z8w/6PAqlE+VEkHId+YHfUDndUbg9sfGRIghg==}
 
   '@oxc-project/types@0.153.0':
     resolution: {integrity: sha512-jSNrRIyvPVLL5E1z/tS5zLAprosGz/FuI1PWwEOz59j3E4TTTzSpqKb/RDGqJhhW0QHYISGXxq582wGx6T11Tw==}
@@ -2456,9 +2456,10 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@momoi-labs/kiso-react@0.14.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(lucide-react@1.53.0(@types/react@19.3.0)(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(redux@5.0.1)':
+  '@momoi-labs/kiso-react@0.41.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(lucide-react@1.53.0(@types/react@19.3.0)(react@19.3.0))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(redux@5.0.1)':
     dependencies:
-      '@momoi-labs/kiso': 0.18.0
+      '@momoi-labs/kiso': 1.20.0
+      aria-hidden: 1.2.6
       class-variance-authority: 0.7.1
       clsx: 2.1.1
       lucide-react: 1.53.0(@types/react@19.3.0)(react@19.3.0)
@@ -2472,7 +2473,7 @@ snapshots:
       - '@types/react-dom'
       - redux
 
-  '@momoi-labs/kiso@0.18.0': {}
+  '@momoi-labs/kiso@1.20.0': {}
 
   '@oxc-project/types@0.153.0': {}
 
